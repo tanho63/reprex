@@ -43,6 +43,7 @@ Imports:
 Suggests:
     covr,
     fortunes,
+    gh,
     miniUI,
     rprojroot,
     sessioninfo,
